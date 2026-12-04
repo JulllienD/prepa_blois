@@ -6,13 +6,15 @@
 
 Note : Un candidat sans étiquette se dit "an out-party candidate"
 ----------
-🇬🇧 a spin doctor||🇫🇷 un conseiller en communication / image
+🇬🇧 a spin doctor||🇫🇷 un conseiller en communication
 ----------
 🇬🇧 a rabble rouser||🇫🇷 un harangueur (de foules)
 
 Note : "the rabble" signifie la populace
 
 harangueur : Personne qui harangue, qui discourt interminablement.
+----------
+🇬🇧 the rabble||🇫🇷 la populace
 ----------
 🇬🇧 a debater||🇫🇷 un spécialiste du débat
 ----------
@@ -56,7 +58,11 @@ Note : make, made, made
 ----------
 🇬🇧 to woo voters||🇫🇷 flatter, courtiser les électeurs
 ----------
-🇬🇧 to compete with sb for power||🇫🇷 rivaliser avec qqn pour le pouvoir
+🇬🇧 to compete with sb for power
+
+Exemple : projected increase in consumption was sustainable, and how coffee could compete with other drinks and attract new consumers.
+
+= de la consommation est viable et comment le café peut rivaliser avec les autres boissons et attirer de nouveaux consommateurs.||🇫🇷 rivaliser avec qqn pour le pouvoir
 ----------
 🇬🇧 to challenge somebody||🇫🇷 défier quelqu’un
 ----------

@@ -1,0 +1,522 @@
+🇬🇧 the electorate||🇫🇷 l’électorat
+----------
+🇬🇧 an electoral roll||🇫🇷 une liste électorale
+----------
+🇬🇧 a constituent||🇫🇷 un électeur de la circonscription
+----------
+🇬🇧 a voter||🇫🇷 un électeur
+----------
+🇬🇧 an abstainer||🇫🇷 un abstentionniste
+----------
+🇬🇧 the voting age||🇫🇷 l’âge légal autorisant à voter
+----------
+🇬🇧 a vote||🇫🇷 un vote, un suffrage, une voix
+----------
+🇬🇧 a proxy vote||🇫🇷 un vote par procuration
+----------
+🇬🇧 a useful vote||🇫🇷 un vote utile
+----------
+🇬🇧 a protest vote||🇫🇷 un vote de protestation
+
+Note : "protest" signifie la contestation
+----------
+🇬🇧 a blank vote||🇫🇷 un vote blanc
+----------
+🇬🇧 - the first ballot
+- the first round of voting (à privilégier)
+- the first round of balloting
+- the first round of elections||🇫🇷 le premier tour de scrutin
+----------
+🇬🇧 - the run-off
+- the second ballot
+- the second round of voting (à privilégier)
+- the second round of balloting
+- the second round of elections||🇫🇷 le deuxième tour de scrutin
+----------
+🇬🇧 - a ballot
+- a round of voting (à privilégier)
+- a round of balloting
+- a round of elections||🇫🇷 un tour de scrutin
+----------
+🇬🇧 a ballot (paper)||🇫🇷 un bulletin de vote
+----------
+🇬🇧 a voting booth / polling booth (UK)||🇫🇷 un isoloir
+----------
+🇬🇧 a ballot box||🇫🇷 une urne (électorale)
+----------
+🇬🇧 the counting (of the votes)||🇫🇷 le dépouillement
+----------
+🇬🇧 the turnout||🇫🇷 la participation / le taux de participation
+----------
+🇬🇧 abstention||🇫🇷 l’abstention
+----------
+🇬🇧 the abstention rate||🇫🇷 le taux d’abstention
+----------
+🇬🇧 over-representation||🇫🇷 la sur-représentation
+----------
+🇬🇧 under-representation||🇫🇷 la sous-représentation
+----------
+🇬🇧 electoral fraud||🇫🇷 la fraude électorale
+
+Note : Prononciation : [frɔːd]
+----------
+🇬🇧 a (landslide) victory||🇫🇷 une victoire (écrasante)
+
+Note : "a landslide" désigne à l'origine un glissement de terrain
+----------
+🇬🇧 a defeat||🇫🇷 une défaite
+----------
+🇬🇧 relative majority||🇫🇷 la majorité relative
+----------
+🇬🇧 overall / absolute majority||🇫🇷 la majorité absolue
+----------
+🇬🇧 the silent majority||🇫🇷 la majorité silencieuse
+----------
+🇬🇧 to be on the electoral roll
+to be registered to vote||🇫🇷 être inscrit sur les listes électorales
+
+Note : be, was/were, been
+----------
+🇬🇧 to take a ballot||🇫🇷 procéder à un scrutin
+
+Note : take, took, taken
+----------
+🇬🇧 to vote by proxy||🇫🇷 voter par procuration
+----------
+🇬🇧 to go to the polls||🇫🇷 aller aux urnes
+
+Note : go, went, gone
+----------
+🇬🇧 to turn out||🇫🇷 participer / se déplacer pour voter
+----------
+🇬🇧 to choose||🇫🇷 choisir
+
+Note : choose, chose, chosen
+----------
+🇬🇧 to elect||🇫🇷 élire
+----------
+🇬🇧 to abstain||🇫🇷 être abstentionniste / s'abstenir
+----------
+🇬🇧 to rig||🇫🇷 truquer
+
+Note : Double la consonne : rigging, rigged
+----------
+🇬🇧 to bribe||🇫🇷 soudoyer, suborner
+----------
+🇬🇧 to stuff ballot boxes||🇫🇷 bourrer les urnes
+
+Note : "to stuff" signifie remplir, garnir
+----------
+🇬🇧 to gag the opposition||🇫🇷 bâillonner l’opposition
+
+Note : "a gag" signifie un bâillon
+----------
+🇬🇧 to supervise, monitor||🇫🇷 superviser, contrôler
+----------
+🇬🇧 to invalidate||🇫🇷 invalider
+----------
+🇬🇧 to obtain a majority||🇫🇷 obtenir la majorité
+----------
+🇬🇧 to win (over) 50% of the votes||🇫🇷 remporter (+ de) 50 % des voix
+
+Note : win, won, won
+----------
+🇬🇧 to win the election||🇫🇷 remporter les élections
+
+Note : win, won, won
+----------
+🇬🇧 to win office||🇫🇷 être élu à un poste
+
+Note : win, won, won
+----------
+🇬🇧 to come into office / power||🇫🇷 arriver au pouvoir
+
+Note : come, came, come
+----------
+🇬🇧 direct/indirect/universal suffrage||🇫🇷 le suffrage direct/indirect/universel
+----------
+🇬🇧 a referendum||🇫🇷 un référendum
+----------
+🇬🇧 a plebiscite||🇫🇷 un plébiscite
+
+Note : déf : Procédé par lequel un homme qui a accédé au pouvoir demande à l'ensemble des citoyens de lui manifester leur confiance, en se prononçant par oui ou par non sur un texte donné. (Larousse)
+----------
+🇬🇧 a voting system||🇫🇷 un système électoral
+----------
+🇬🇧 the list system||🇫🇷 le système du scrutin de liste
+----------
+🇬🇧 a flexible list||🇫🇷 une liste panachée
+
+Note : Le panachage est une méthode électorale qui autorise le vote en faveur de candidats de listes différentes, voire de non candidats.
+----------
+🇬🇧 a one-round proportional system||🇫🇷 une proportionnelle à un tour
+----------
+🇬🇧 a secret ballot||🇫🇷 un vote à bulletin secret
+----------
+🇬🇧 a representative||🇫🇷 un représentant
+----------
+🇬🇧 (in)eligibility||🇫🇷 l’(in)éligibilité
+----------
+🇬🇧 the presidential election||🇫🇷 les élections présidentielles
+----------
+🇬🇧 general elections||🇫🇷 les élections législatives
+
+Note : Aux États-Unis, précédé par les "Primaries" (les élections primaires)
+----------
+🇬🇧 local elections||🇫🇷 les élections municipales / locales
+----------
+🇬🇧 multi-party elections||🇫🇷 les élections multipartites
+----------
+🇬🇧 a direct election||🇫🇷 une élection au suffrage direct
+----------
+🇬🇧 a two-stage / a two-tier election||🇫🇷 une élection à deux tours
+----------
+🇬🇧 an election on a majority basis||🇫🇷 une élection au scrutin majoritaire
+
+Note : Pluriel de basis : bases
+----------
+🇬🇧 a by-election||🇫🇷 une élection partielle
+
+Note : Organisée pour remplacer un élu démissionnaire ou décédé
+----------
+🇬🇧 a cross-party / a coalition majority||🇫🇷 une majorité de coalition
+
+Note : coalition : union de partis politiques
+----------
+🇬🇧 an election reform||🇫🇷 une réforme électorale
+----------
+🇬🇧 to call an election||🇫🇷 appeler aux urnes / organiser des élections
+----------
+🇬🇧 to call an early election||🇫🇷 organiser des élections anticipées
+----------
+🇬🇧 a constituency, a district||🇫🇷 une circonscription
+----------
+🇬🇧 a candidacy||🇫🇷 une candidature
+----------
+🇬🇧 a candidate||🇫🇷 un candidat
+
+Note : Un candidat sans étiquette se dit "an out-party candidate"
+----------
+🇬🇧 a spin doctor||🇫🇷 un conseiller en communication
+----------
+🇬🇧 a rabble rouser||🇫🇷 un harangueur (de foules)
+
+Note : "the rabble" signifie la populace
+
+harangueur : Personne qui harangue, qui discourt interminablement.
+----------
+🇬🇧 the rabble||🇫🇷 la populace
+----------
+🇬🇧 a debater||🇫🇷 un spécialiste du débat
+----------
+🇬🇧 a (TV) debate||🇫🇷 un débat (télévisé)
+----------
+🇬🇧 a rival, an opponent||🇫🇷 un rival / opposant
+----------
+🇬🇧 rivalry||🇫🇷 la rivalité
+----------
+🇬🇧 a contestant, a contender||🇫🇷 un concurrent / candidat sérieux
+----------
+🇬🇧 a contest||🇫🇷 une lutte / une compétition
+----------
+🇬🇧 a campaigner||🇫🇷 un militant / candidat en campagne
+----------
+🇬🇧 an opinion poll||🇫🇷 un sondage d’opinion
+----------
+🇬🇧 the popularity rating||🇫🇷 la cote de popularité
+----------
+🇬🇧 to run for office||🇫🇷 se présenter à des élections
+
+Note : run, ran, run
+----------
+🇬🇧 to stand as candidate||🇫🇷 se porter candidat
+
+Note : stand, stood, stood
+----------
+🇬🇧 to campaign||🇫🇷 faire campagne
+----------
+🇬🇧 to launch a campaign||🇫🇷 lancer une campagne
+----------
+🇬🇧 to canvas a district||🇫🇷 faire du porte à porte électoral
+----------
+🇬🇧 to press the flesh||🇫🇷 prendre un bain de foule
+
+Note : Expression idiomatique (serrer des mains)
+----------
+🇬🇧 to make a speech||🇫🇷 faire un discours
+
+Note : make, made, made
+----------
+🇬🇧 to woo voters||🇫🇷 flatter, courtiser les électeurs
+----------
+🇬🇧 to compete with sb for power
+
+Exemple : projected increase in consumption was sustainable, and how coffee could compete with other drinks and attract new consumers.
+
+= de la consommation est viable et comment le café peut rivaliser avec les autres boissons et attirer de nouveaux consommateurs.||🇫🇷 rivaliser avec qqn pour le pouvoir
+----------
+🇬🇧 to challenge somebody||🇫🇷 défier quelqu’un
+----------
+🇬🇧 to contest a seat||🇫🇷 (se) disputer un siège
+
+Note : Dans une assemblée
+----------
+🇬🇧 sitting||🇫🇷 sortant (susceptible d’être réélu)
+
+Note : Se dit d'un élu en exercice
+----------
+🇬🇧 outgoing||🇫🇷 sortant (non réélu ou qui s'en va)
+----------
+🇬🇧 the ruling party||🇫🇷 le parti au pouvoir, la majorité
+----------
+🇬🇧 an alliance||🇫🇷 une alliance
+----------
+🇬🇧 an opposition party||🇫🇷 un parti d’opposition
+----------
+🇬🇧 a splinter party||🇫🇷 un parti dissident
+
+Note : "a splinter" désigne un éclat ou une écharde
+----------
+🇬🇧 political dissidence||🇫🇷 la dissidence
+
+Note : déf : the act of publicly disagreeing with and criticizing the government or a powerful person or group
+----------
+🇬🇧 a political dissenter||🇫🇷 un dissident
+----------
+🇬🇧 a cleavage||🇫🇷 une division / un clivage
+----------
+🇬🇧 a split, a rift||🇫🇷 une scission
+----------
+🇬🇧 a manifesto||🇫🇷 un manifeste
+
+Note : déf : a written statement of the beliefs, aims, and policies of an organization, especially a political party
+----------
+🇬🇧 a platform||🇫🇷 un programme
+
+Note : Dans un contexte politique (programme électoral)
+----------
+🇬🇧 ideology||🇫🇷 l’idéologie
+----------
+🇬🇧 an ideologist||🇫🇷 un idéologue
+----------
+🇬🇧 financing||🇫🇷 le financement
+----------
+🇬🇧 a slush fund||🇫🇷 une caisse noire
+
+Note : déf : an amount of money that is kept for dishonest or illegal activities in politics or business
+----------
+🇬🇧 the party members||🇫🇷 les membres du parti
+----------
+🇬🇧 party membership||🇫🇷 l’adhésion à un parti / les effectifs
+----------
+🇬🇧 the leadership||🇫🇷 la direction / les dirigeants
+----------
+🇬🇧 a party leader||🇫🇷 un chef de file
+----------
+🇬🇧 a party official||🇫🇷 un responsable du parti
+
+Note : Parfois qualifié d'apparatchik
+----------
+🇬🇧 a reformist||🇫🇷 un réformateur
+----------
+🇬🇧 the rank-and-file||🇫🇷 la base
+
+Note : Les militants et membres de base (sans responsabilités)
+----------
+🇬🇧 activism||🇫🇷 le militantisme
+----------
+🇬🇧 an activist||🇫🇷 un militant
+----------
+🇬🇧 a party cell||🇫🇷 une cellule du parti
+----------
+🇬🇧 a party congress/conference||🇫🇷 un congrès du parti
+----------
+🇬🇧 to found (a party)||🇫🇷 fonder (un parti)
+----------
+🇬🇧 to finance||🇫🇷 financer
+----------
+🇬🇧 to join (a party)||🇫🇷 adhérer (à un parti)
+----------
+🇬🇧 to claim a membership of||🇫🇷 revendiquer un effectif de
+----------
+🇬🇧 to reform||🇫🇷 réformer
+----------
+🇬🇧 to hand out (pamphlets, tracts)||🇫🇷 distribuer (des tracts)
+----------
+🇬🇧 a political leaning||🇫🇷 une tendance / inclinaison politique
+----------
+🇬🇧 a stance, a position||🇫🇷 une position, une opinion
+----------
+🇬🇧 the left wing||🇫🇷 la gauche
+
+Note : "wing" signifie l'aile
+----------
+🇬🇧 the right wing||🇫🇷 la droite
+----------
+🇬🇧 the centre||🇫🇷 le centre
+
+Note : Orthographe US : "center"
+----------
+🇬🇧 a sympathizer||🇫🇷 un sympathisant
+----------
+🇬🇧 support||🇫🇷 un soutien
+
+Note : Nom indénombrable
+----------
+🇬🇧 approval/disapproval||🇫🇷 l’approbation / la désapprobation
+----------
+🇬🇧 agreement/disagreement||🇫🇷 l’accord / le désaccord
+----------
+🇬🇧 a complaint||🇫🇷 une doléance / plainte
+----------
+🇬🇧 a clash||🇫🇷 un affrontement
+----------
+🇬🇧 a quarrel, a bone of contention||🇫🇷 une querelle, une pomme de discorde
+
+Note : "a bone" signifie un os
+----------
+🇬🇧 a hard-line approach||🇫🇷 le jusqu’au-boutisme
+
+Note : Un partisan de cette approche est un "hard-liner" (un pur et dur)
+----------
+🇬🇧 a swing to (the left)||🇫🇷 un virage à (gauche)
+----------
+🇬🇧 a turnabout, a turnaround||🇫🇷 une volte-face
+
+Note : Proche de "a U-turn" (un demi-tour)
+----------
+🇬🇧 to advocate||🇫🇷 préconiser / défendre
+----------
+🇬🇧 to urge||🇫🇷 inciter / presser
+
+Note : Prononciation : [ɜːdʒ]
+----------
+🇬🇧 to back, to support||🇫🇷 soutenir
+----------
+🇬🇧 to defend||🇫🇷 défendre
+----------
+🇬🇧 to take sides with, to side with||🇫🇷 prendre parti pour
+----------
+🇬🇧 to (dis)approve (of something)||🇫🇷 (dés)approuver (qqch)
+----------
+🇬🇧 to (dis)agree (with)||🇫🇷 (ne pas) être d’accord (avec)
+----------
+🇬🇧 to dispute||🇫🇷 contester
+----------
+🇬🇧 to question||🇫🇷 mettre en doute / contester
+
+Note : Prononciation : ['kwestʃən]
+----------
+🇬🇧 to contradict||🇫🇷 contredire
+----------
+🇬🇧 to oppose (something)||🇫🇷 s’opposer (à quelque chose)
+----------
+🇬🇧 to complain||🇫🇷 se plaindre
+----------
+🇬🇧 to protest||🇫🇷 protester
+----------
+🇬🇧 to lodge a protest||🇫🇷 protester solennellement
+----------
+🇬🇧 to swing to (the right)||🇫🇷 virer à (droite)
+
+Note : swing, swung, swung
+----------
+🇬🇧 to back-pedal||🇫🇷 faire marche-arrière
+----------
+🇬🇧 to soften an opinion||🇫🇷 nuancer une opinion
+
+Note : De "soft" (doux)
+----------
+🇬🇧 to toughen a position||🇫🇷 durcir une position
+
+Note : Prononciation : ['tʌfn]. De "tough" (dur)
+----------
+🇬🇧 to disown||🇫🇷 renier, désavouer
+----------
+🇬🇧 to criticize||🇫🇷 critiquer
+----------
+🇬🇧 to challenge||🇫🇷 remettre en question, contester
+----------
+🇬🇧 to condemn||🇫🇷 condamner
+----------
+🇬🇧 Law commission||🇫🇷 la commission des Lois
+----------
+🇬🇧 a lawgiver, a legislator (UK) a lawmaker (US)||🇫🇷 un législateur
+----------
+🇬🇧 a draft||🇫🇷 un avant-projet de loi
+----------
+🇬🇧 a bill||🇫🇷 un projet de loi
+----------
+🇬🇧 a reform||🇫🇷 une réforme
+----------
+🇬🇧 a law||🇫🇷 une loi
+----------
+🇬🇧 a law against (smoking)||🇫🇷 une loi interdisant (de fumer)
+----------
+🇬🇧 a law on (crime)||🇫🇷 une loi sur (la délinquance)
+----------
+🇬🇧 an Act of Parliament||🇫🇷 une loi (adoptée par le Parlement)
+
+Note : Devient un "Act" une fois voté et signé
+----------
+🇬🇧 a motion||🇫🇷 une motion, une proposition
+----------
+🇬🇧 a motion of no confidence||🇫🇷 une motion de censure
+----------
+🇬🇧 an article||🇫🇷 un article
+
+Note : D'une loi ou d'un traité
+----------
+🇬🇧 a provision||🇫🇷 une disposition
+
+Note : Clause ou mesure d'une loi
+----------
+🇬🇧 an amendment||🇫🇷 un amendement
+----------
+🇬🇧 a decree||🇫🇷 un décret
+----------
+🇬🇧 an ordinance, an order||🇫🇷 une ordonnance, un arrêté
+----------
+🇬🇧 a lobby / a pressure group||🇫🇷 un lobby, un groupe de pression
+----------
+🇬🇧 lobbying||🇫🇷 le lobbying
+----------
+🇬🇧 a lobby||🇫🇷 un couloir
+
+Note : Sens architectural d'origine où l'on abordait les élus
+----------
+🇬🇧 a petition||🇫🇷 une requête, une pétition
+----------
+🇬🇧 the repeal of a law||🇫🇷 l’abrogation d’une loi
+----------
+🇬🇧 to draft a law / bill||🇫🇷 rédiger un avant-projet de loi
+----------
+🇬🇧 to sponsor a bill||🇫🇷 introduire un projet de loi
+
+Note : Présenter officiellement un texte au vote
+----------
+🇬🇧 to take a vote||🇫🇷 procéder à un vote
+
+Note : take, took, taken
+----------
+🇬🇧 to pass a bill / law||🇫🇷 adopter un projet de loi / une loi
+----------
+🇬🇧 to amend||🇫🇷 amender / modifier
+----------
+🇬🇧 to present a petition (to)||🇫🇷 soumettre une demande / pétition (à)
+----------
+🇬🇧 to oppose a bill||🇫🇷 s’opposer à un projet de loi
+----------
+🇬🇧 to filibuster||🇫🇷 faire de l’obstruction parlementaire
+
+Note : Technique de blocage par des discours interminables
+----------
+🇬🇧 to defeat a bill||🇫🇷 rejeter un projet de loi
+----------
+🇬🇧 to withdraw a bill||🇫🇷 retirer un projet de loi
+
+Note : withdraw, withdrew, withdrawn
+----------
+🇬🇧 to lobby||🇫🇷 faire pression
+----------
+🇬🇧 to repeal a law||🇫🇷 abroger une loi

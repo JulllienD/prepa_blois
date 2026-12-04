@@ -1,8 +1,9 @@
 a constituency, a district;une circonscription;...;...;N;LIVRE;B2
 a candidacy;une candidature;...;...;N;LIVRE;B2
 a candidate;un candidat;Un candidat sans étiquette se dit "an out-party candidate";...;N;LIVRE;A2
-a spin doctor;un conseiller en communication / image;...;...;N;LIVRE;C1
+a spin doctor;un conseiller en communication;...;...;N;LIVRE;C1
 a rabble rouser;un harangueur (de foules);"the rabble" signifie la populace<br><br>harangueur : Personne qui harangue, qui discourt interminablement.;...;N;LIVRE;C2
+the rabble;la populace;...;...;N;LIVRE;B2
 a debater;un spécialiste du débat;...;...;N;LIVRE;B2
 a (TV) debate;un débat (télévisé);...;...;N;LIVRE;B1
 a rival, an opponent;un rival / opposant;...;...;N;LIVRE;B1
@@ -20,7 +21,7 @@ to canvas a district;faire du porte à porte électoral;...;...;V;LIVRE;C1
 to press the flesh;prendre un bain de foule;Expression idiomatique (serrer des mains);...;EXPR;LIVRE;C2
 to make a speech;faire un discours;make, made, made;...;VI;LIVRE;A2
 to woo voters;flatter, courtiser les électeurs;...;...;V;LIVRE;C1
-to compete with sb for power;rivaliser avec qqn pour le pouvoir;...;...;V;LIVRE;B2
+to compete with sb for power;rivaliser avec qqn pour le pouvoir;...;projected increase in consumption was sustainable, and how coffee could compete with other drinks and attract new consumers.<br><br>= de la consommation est viable et comment le café peut rivaliser avec les autres boissons et attirer de nouveaux consommateurs. ;V;LIVRE;B2
 to challenge somebody;défier quelqu’un;...;...;V;LIVRE;B2
 to contest a seat;(se) disputer un siège;Dans une assemblée;...;V;LIVRE;C1
 sitting;sortant (susceptible d’être réélu);Se dit d'un élu en exercice;...;ADJ;LIVRE;B2

@@ -33,7 +33,7 @@ a defeat;une défaite;...;...;N;LIVRE;B1
 relative majority;la majorité relative;...;...;N;LIVRE;C1
 overall / absolute majority;la majorité absolue;...;...;N;LIVRE;B2
 the silent majority;la majorité silencieuse;...;...;N;LIVRE;B2
-to be on the electoral roll / be registered to vote;être inscrit sur les listes électorales;be, was/were, been;...;VI;LIVRE;B2
+to be on the electoral roll<br>to be registered to vote;être inscrit sur les listes électorales;be, was/were, been;...;VI;LIVRE;B2
 to take a ballot;procéder à un scrutin;take, took, taken;...;VI;LIVRE;C1
 to vote by proxy;voter par procuration;...;...;V;LIVRE;B2
 to go to the polls;aller aux urnes;go, went, gone;...;VI;LIVRE;B1

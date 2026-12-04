@@ -3,12 +3,16 @@
 🇬🇧 a referendum||🇫🇷 un référendum
 ----------
 🇬🇧 a plebiscite||🇫🇷 un plébiscite
+
+Note : déf : Procédé par lequel un homme qui a accédé au pouvoir demande à l'ensemble des citoyens de lui manifester leur confiance, en se prononçant par oui ou par non sur un texte donné. (Larousse)
 ----------
 🇬🇧 a voting system||🇫🇷 un système électoral
 ----------
 🇬🇧 the list system||🇫🇷 le système du scrutin de liste
 ----------
 🇬🇧 a flexible list||🇫🇷 une liste panachée
+
+Note : Le panachage est une méthode électorale qui autorise le vote en faveur de candidats de listes différentes, voire de non candidats.
 ----------
 🇬🇧 a one-round proportional system||🇫🇷 une proportionnelle à un tour
 ----------
@@ -41,6 +45,8 @@ Note : Pluriel de basis : bases
 Note : Organisée pour remplacer un élu démissionnaire ou décédé
 ----------
 🇬🇧 a cross-party / a coalition majority||🇫🇷 une majorité de coalition
+
+Note : coalition : union de partis politiques
 ----------
 🇬🇧 an election reform||🇫🇷 une réforme électorale
 ----------
